@@ -8,21 +8,21 @@ const slides = [
     description:
       "We work with the best restaurants and stores. We support our partners every step of the way and empower their growth. Ready to take your business to the next level?",
     image:
-      "https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&q=80",
+      "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=800&q=80",
   },
   {
     title: "Delivering happiness",
     description:
       "Our dedicated riders ensure your orders reach customers quickly and safely. Join thousands of delivery partners earning on their own schedule.",
     image:
-      "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=800&q=80",
+      "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&q=80",
   },
   {
     title: "Fresh & quality products",
     description:
       "From farm to table, we ensure the highest quality standards. Partner with us to showcase your best products to millions of customers.",
     image:
-      "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&q=80",
+      "https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&q=80",
   },
 ];
 

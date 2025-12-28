@@ -12,10 +12,10 @@ const Home = () => {
         heading={{
           text: (
             <>
-              food <br /> and groceries <br /> in a tap
+              Food <br /> and Groceries <br /> In a Tap
             </>
           ),
-          className: "text-white font-bold mb-16 ml-10 text-4xl md:text-7xl",
+          className: "text-white font-bold mb-16 ml-10 text-5xl md:text-7xl",
         }}
         subText={[
           {

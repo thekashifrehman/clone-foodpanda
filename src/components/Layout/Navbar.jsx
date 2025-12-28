@@ -9,7 +9,7 @@ export default function Navbar() {
     { name: "Partners", path: "/partners" },
     {
       name: "Panda Ads",
-      path: "https://panda-ads.vercel.app/",
+      path: "https://clone-pandads.vercel.app/",
       type: "external",
     },
 
